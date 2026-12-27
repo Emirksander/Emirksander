@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Emirksander Monteiro 👋
 
-<!--
-**Emirksander/Emirksander** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Final-year Computer Science student at the **University of Nyíregyháza, Hungary** (graduating June 2027), originally from **São Tomé and Príncipe**.
 
-Here are some ideas to get you started:
+I'm interested in **software development, data, and AI for education** — especially tools that help teachers and students work better together.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔭 Currently working on
+- **EduNexus** — my bachelor's thesis: a classroom web application built with **Node.js** (backend) and **React** (frontend)
+- Strengthening my portfolio with finished, documented projects in Java, JavaScript, and data/AI
+
+## 🛠️ Tech I use
+- **Languages:** Java, JavaScript, SQL, HTML, CSS, C
+- **Web:** Node.js, React, Bootstrap, jQuery
+- **Tools:** Git, GitHub, VS Code, Figma
+
+## 🌱 Currently learning
+- Data analysis and machine learning with Python
+- AI applications in education
+
+## 🎓 Background
+- BSc Computer Science (English-taught), University of Nyíregyháza — finishing June 2027
+- Native Portuguese speaker, English B2
+
+*Open to graduate roles and master's opportunities in software, data, and AI from 2027.*
