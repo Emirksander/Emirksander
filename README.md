@@ -1,6 +1,6 @@
 # Hi, I'm Emirksander Monteiro 👋
 
-Final-year Computer Science student at the **University of Nyíregyháza, Hungary** (graduating June 2027), originally from **São Tomé and Príncipe**.
+Final-year Computer Science student at the **University of Nyíregyháza, Hungary**, originally from **São Tomé and Príncipe**.
 
 I'm interested in **software development, data, and AI for education** — especially tools that help teachers and students work better together.
 
